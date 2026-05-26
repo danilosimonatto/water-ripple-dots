@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  background-color: #f1f3f3;
+}
+
+canvas {
+  position: fixed;
+  inset: 0;
+  display: block;
+}
